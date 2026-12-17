@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Recarga Fácil · Reload a page without cache in Chrome</title>
+  <meta name="description" content="Still seeing an older version of a site? Click the lightning bolt and Recarga Fácil will request the files again without opening developer tools.">
+  <link rel="icon" href="../mark.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="es" href="../">
+  <link rel="alternate" hreflang="en" href="../en/">
+  <link rel="stylesheet" href="../site.css">
+  <script defer src="../demo.js"></script>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="./"><img alt="" src="../mark.svg" width="43" height="43">Recarga Fácil</a>
+    <nav aria-label="Main">
+      <a href="#guia">User guide</a>
+      <a href="#ayuda">Help</a>
+      <a href="../privacidad/#en">Privacy</a>
+      <a class="language" href="../" hreflang="es" lang="es">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+        Español
+      </a>
+    </nav>
+  </header>
+  <main>
+    <div class="wrap hero">
+      <div class="intro">
+        <p class="eyebrow"><span></span>Free extension for Chrome</p>
+        <h1>Reload a page<br><em>without cache.<svg aria-hidden="true" viewBox="0 0 320 22" preserveAspectRatio="none"><path d="M2 14 Q128 -9 312 10 Q322 12 315 16 Q148 8 12 21Z" fill="#40e5ac"/></svg></em></h1>
+        <p class="sub">Still seeing an older version of a site? Click the lightning bolt and Recarga Fácil will request the files again without opening developer tools.</p>
+        <div class="links">
+          <button class="demo-btn" type="button" hidden data-try="Try the demo" data-again="Show original">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 11a9 9 0 1 0-2.5 7.3M21 4v7h-7"/></svg>
+            <span>Try the demo</span>
+          </button>
+          <a class="guide-link" href="#guia">View guide<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a>
+        </div>
+      </div>
+      <div class="scene" id="demo">
+        <div class="dotted"></div>
+        <svg aria-hidden="true" class="orbit" viewBox="0 0 612 454" fill="none">
+          <ellipse cx="306" cy="226" rx="309" ry="177" transform="rotate(-24 306 226)" stroke="#b5d8ff" stroke-width="1.8"/>
+          <path d="m77 60 4 -14 4 14 14 4 -14 4 -4 15 -4 -15 -14 -4Z" fill="#0070fb"/>
+          <path d="m470 432 5 -18 5 18 18 5 -18 5 -5 17 -5 -17 -18 -5Z" fill="#00bb88"/>
+          <circle cx="31" cy="313" r="6" fill="#35d9ad"/><circle cx="523" cy="49" r="6" fill="#538afa"/>
+        </svg>
+        <div class="browser" aria-hidden="true">
+          <div class="bar"><i></i><i></i><i></i><div class="tab"></div><span>+</span></div>
+          <div class="toolbar">
+            <svg viewBox="0 0 55 22"><path d="M9 4 2 11l7 7M2 11h15m31-4a8 8 0 1 0 1 7M49 2v6h-6"/></svg>
+            <div class="url"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 1 1 8 0v3"/></svg>example.com</div>
+            <span class="bolt"><img src="../mark.svg" alt="" width="46" height="46"></span>
+            <svg class="puzzle" viewBox="0 0 24 24"><path d="M3 4h6a3 3 0 1 1 6 0h5v6a3 3 0 1 1 0 6v5h-5a3 3 0 0 0-6 0H3v-6a3 3 0 0 0 0-6Z"/></svg>
+            <b>⋮</b>
+          </div>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 308" fill="none" aria-hidden="true" class="landscape">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="var(--sky-top,#72cafa)"/>
+      <stop offset=".65" stop-color="var(--sky-low,#fff4cd)"/>
+    </linearGradient>
+    <linearGradient id="lake" x2=".25" y2="1">
+      <stop stop-color="var(--lake-top,#98f2e7)"/>
+      <stop offset="1" stop-color="var(--lake-base,#318ecc)"/>
+    </linearGradient>
+    <g id="pine">
+      <path d="M0 0 -8 24 -4 22 -14 42 -9 40 -21 62 -14 60 -28 84 -19 81 -34 105 -2 99 -2 120 3 120 3 99 32 104 18 81 27 84 14 60 20 62 9 40 14 42 4 22 8 24Z"/>
+    </g>
+    <g id="grove">
+      <use href="#pine" transform="translate(4 40) scale(.4)"/>
+      <use href="#pine" transform="translate(21 23) scale(.55)"/>
+      <use href="#pine" transform="translate(40 39) scale(.44)"/>
+      <use href="#pine" transform="translate(61 10) scale(.76)"/>
+      <use href="#pine" transform="translate(82 24) scale(.5)"/>
+      <use href="#pine" transform="translate(102 40) scale(.34)"/>
+    </g>
+    <path id="star" d="M0 -5Q0 0 5 0Q0 0 0 5Q0 0 -5 0Q0 0 0 -5Z"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H640V308H0Z"/>
+  <g class="day">
+    <circle cx="404" cy="90" r="64" fill="#fff1ac" opacity=".35"/>
+    <circle cx="404" cy="90" r="46" fill="#fff7c3"/>
+    <g fill="#fff" opacity=".87">
+      <path d="M45 65Q51 57 71 56Q76 40 94 42Q118 16 138 47Q154 45 162 56Q182 56 198 65Z"/>
+      <path d="M267 97Q271 91 290 89Q309 68 325 85Q335 83 340 90L371 97Z"/>
+      <path d="M457 55Q468 50 483 50Q500 27 526 41Q547 9 570 42Q594 40 608 55Z"/>
+    </g>
+    <path d="M216 50q8 -1 14 7q6 -11 16 -10m13 -14q5 -2 10 4q4 -8 12 -8m-23 35q4 -1 8 4q3 -7 9 -7" stroke="#214278" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+  <g class="night" fill="#fffbd5">
+    <path d="M229 32a40 40 0 1 0 42 57 42 42 0 0 1 -42 -57"/>
+    <use href="#star" x="89" y="46"/><use href="#star" x="160" y="22"/><use href="#star" x="175" y="77"/>
+    <use href="#star" x="314" y="67"/><use href="#star" x="401" y="103"/><use href="#star" x="456" y="30"/>
+    <use href="#star" x="389" y="40"/><use href="#star" x="544" y="53"/><use href="#star" x="600" y="26"/>
+    <path stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-dasharray=".1 46 1 88" d="M20 22h520M70 94h463M108 53h440M36 77h325"/>
+  </g>
+  <path fill="#6694eb" d="M0 189 92 109 167 158 282 64 367 143 397 126 435 156 513 73 640 168V203H0Z"/>
+  <path fill="#3c6ad1" d="M204 148 282 64 277 112 312 142 335 134 415 177 513 73 561 138 640 146V201H178Z"/>
+  <path fill="#eafbff" d="M221 114 282 64 331 110 286 91 275 111 258 98ZM470 119 513 73 545 97 513 90 499 109 498 100Z"/>
+  <path fill="#2958b7" d="M0 91 58 71 175 153 217 146 314 190 395 163 422 175 577 111 640 99V220H0Z"/>
+  <path fill="#179c9c" d="M0 156Q104 115 190 170T386 190Q496 170 640 130V241H0Z"/>
+  <path fill="url(#lake)" d="M0 196H640V308H0Z"/>
+  <path fill="#fffad6" opacity=".74" d="m296 200 144 -1 -73 4 47 2 -65 3 25 -5zm12 21 75 -3 -13 4zm-76 16 104 -5 -42 5zm143 20 119 6 -107 -2zm-167 16 70 -5 -4 5z"/>
+  <g fill="#116585">
+    <use href="#grove" transform="translate(292 153) scale(-.61 .61)"/>
+    <use href="#grove" transform="translate(235 139) scale(-.75 .75)"/>
+    <use href="#grove" transform="translate(408 161) scale(.55)"/>
+    <use href="#grove" transform="translate(469 131) scale(.87)"/>
+    <path d="M0 170 183 184 309 202 163 210 0 207ZM407 202 640 165V215Z"/>
+  </g>
+  <g fill="#073976">
+    <use href="#grove" transform="translate(8 104) scale(1.4)"/>
+    <use href="#grove" transform="translate(134 157) scale(.85)"/>
+    <use href="#grove" transform="translate(475 148) scale(1)"/>
+    <use href="#pine" transform="translate(529 102)"/>
+    <path d="M0 183 238 226 0 240ZM465 221 640 191V230Z"/>
+  </g>
+  <g fill="#081f4f">
+    <path d="M0 217Q85 235 224 308H0ZM338 308Q455 281 523 250T640 218V308Z"/>
+    <use href="#pine" transform="translate(13 62) scale(1.98)"/>
+    <use href="#pine" transform="translate(70 145) scale(1.1)"/>
+    <use href="#pine" transform="translate(110 198) scale(.7)"/>
+    <use href="#pine" transform="translate(480 206) scale(.72)"/>
+    <use href="#pine" transform="translate(546 159) scale(1.2)"/>
+    <use href="#pine" transform="translate(594 59) scale(2)"/>
+    <use href="#pine" transform="translate(638 84) scale(2)"/>
+  </g>
+</svg>
+
+          <svg class="pointer" viewBox="0 0 76 84">
+            <path d="M6 5 68 39 43 44 57 69 42 78 28 51 11 67Z" fill="#56f7bc" stroke="#092451" stroke-width="5" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <p class="status" role="status">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path class="time" d="M12 6v6l4 2"/><path class="check" d="m7 12 3.5 3.5L17 9"/></svg>
+          <span data-before="Demo · Previous version" data-after="Demo · Page updated">Demo · Previous version</span>
+        </p>
+      </div>
+    </div>
+    <section id="guia" class="guide">
+      <div class="wrap">
+        <h2>Three ways to reload</h2>
+        <p class="tip">Save your work and start with a single click. The first two options keep your cookies and local data.</p>
+        <ol class="modes"><li><p class="action"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M5 11h14M12 2v9"/><path d="M5 11V9a7 7 0 0 1 7-7v9Z" fill="currentColor"/></svg>Left-click</p><h3>Reload without cache</h3><p>Click the lightning bolt in the Chrome toolbar. Only the current tab reloads, bypassing the files saved in the HTTP cache.</p></li>
+<li><p class="action"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M5 11h14M12 2v9"/><path d="M19 11V9a7 7 0 0 0-7-7v9Z" fill="currentColor"/></svg>Right-click</p><h3>Clear cache and reload</h3><p>If the page still looks outdated, choose this option from the icon menu. Chrome clears the site’s cache before reloading. Other tabs on the same origin may share that cache.</p></li>
+<li><p class="action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M9 6V3h6v3M6 6l1 15h10l1-15m-8 4v7m4-7v7"/></svg>Right-click and confirm</p><h3>Clear data and reload…</h3><p>Check the site before confirming. Chrome will clear its cache and local storage, plus cookies across the entire domain.</p><strong class="caution">This cannot be undone. You may lose session data and be signed out on other subdomains.</strong></li></ol>
+      </div>
+    </section>
+    <section id="ayuda" aria-labelledby="support-title" class="wrap support">
+      <div>
+        <h2 id="support-title">Help and contact</h2>
+        <p>Need help? Email David Fragoso Porras with the option you chose and any message you saw. Leave out passwords and private information.</p>
+        <a href="mailto:davidfragoso14@gmail.com">davidfragoso14@gmail.com</a>
+      </div>
+      <div class="faq"><details><summary>How do I pin the lightning bolt in Chrome?</summary><p>With Recarga Fácil installed on your computer, click the puzzle piece in the toolbar to open Extensions. Find Recarga Fácil and click the pin. Right-click the lightning bolt and select “Options” to open the illustrated guide.</p></details>
+<details><summary>What do the symbols on the icon mean?</summary><p>Three dots indicate that the action is in progress. “OK” means Chrome accepted the reload request. If you see “!”, hover over the icon for details. Use an HTTP or HTTPS page, as Chrome protects its internal pages.</p></details>
+<details><summary>What if I cancel the cleanup?</summary><p>Before confirming, choose “Cancel”, press Esc or close the window to keep your data. If you change pages and request another cleanup, check the address in the new confirmation.</p></details>
+<details><summary>Why do I still see the old version?</summary><p>The server may still be delivering old files, or the app may use its own offline copy. Check with the site’s support team before clearing your data. The demo on this page only changes the illustration.</p></details>
+<details><summary>Does the extension keep my browsing history?</summary><p>Recarga Fácil temporarily uses the tab address in your browser. It keeps no browsing log and never sends the address to the publisher. It has no advertising or trackers and does not request removal of browsing history or saved passwords.</p></details></div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>Recarga Fácil · v1.1.1 · David Fragoso Porras</span>
+    <a href="../privacidad/#en">Privacy policy</a>
+  </div></footer>
+</body>
+</html>

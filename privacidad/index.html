@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Cómo Recarga Fácil usa los datos de la pestaña y qué borra cada opción. Privacy policy for the Recarga Fácil Chrome extension.">
+  <title>Recarga Fácil · Política de privacidad / Privacy policy</title>
+  <link rel="icon" href="../mark.svg">
+  <style>
+    :root {
+      --ink: #0a2049;
+      --text: #304662;
+      --muted: #546986;
+      --accent: #154fd6;
+      --line: #dce5f1;
+      font: 106.25%/1.65 system-ui, sans-serif;
+      color: var(--text);
+      background: #fff;
+    }
+    * { box-sizing: border-box }
+    body { margin: 0; border-top: 4px solid var(--accent) }
+    header, main { width: min(44rem, 89%); margin: auto }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.15rem 0;
+      gap: .75rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand { text-decoration: none; display: flex; gap: .55rem; align-items: center; font-size: 1.2rem; letter-spacing: -.035em }
+    .brand, strong, h1, h2, h3 { color: var(--ink); font-weight: 700 }
+    nav { display: flex; padding: 3px; background: #eef3fc; border-radius: .65rem }
+    nav a { padding: .38rem .85rem; font-size: .85rem; font-weight: 600; text-decoration: none; border-radius: .5rem }
+    body:not(:has(#en:target)) nav [lang="es"], body:has(#en:target) nav [lang="en"] {
+      background: var(--accent);
+      color: white;
+    }
+    #en:not(:target), #en:target ~ #es { display: none }
+    article { scroll-margin-top: 12rem; padding: clamp(2rem, 6vw, 3.3rem) 0 4rem }
+    article:focus { outline: none }
+    h1, h2, h3 { line-height: 1.22; margin: 0; text-wrap: balance }
+    h1 { font-size: clamp(2rem, 6vw, 3rem); letter-spacing: -.045em }
+    h2 { margin-top: 2.1rem; font-size: 1.41rem; letter-spacing: -.025em }
+    h3 { font-size: 1.05rem }
+    p { margin: .65rem 0 0 }
+    .meta { color: var(--muted); font-size: .87rem; margin-top: .6rem; text-wrap: balance }
+    .lead { font-size: 1.14rem; margin-top: 1.4rem; color: var(--ink) }
+    a { color: var(--accent); text-underline-offset: .18em; overflow-wrap: anywhere }
+    a:hover { text-decoration: underline; text-decoration-thickness: 2px }
+    a:focus-visible { outline: 3px solid #038362; outline-offset: 3px }
+    code { font-size: .9em; color: var(--ink); overflow-wrap: anywhere }
+    ol { padding: 0; margin: 1.3rem 0; list-style: none; counter-reset: choice }
+    li { position: relative; padding-left: 2.7rem; margin-top: 1.25rem; counter-increment: choice }
+    li::before {
+      content: counter(choice);
+      position: absolute;
+      left: 0;
+      top: -.2rem;
+      width: 1.9rem;
+      line-height: 1.9rem;
+      text-align: center;
+      border-radius: 50%;
+      background: #eaf1ff;
+      color: var(--accent);
+      font-size: .94rem;
+      font-weight: 700;
+    }
+    li p { margin-top: .3rem }
+    .notice {
+      margin: 1.5rem 0;
+      border-left: 4px solid #d78d19;
+      padding: .95rem 1.15rem;
+      background: #fff8e9;
+      color: #604113;
+      font-size: .94rem;
+    }
+    .notice strong { color: #563407 }
+    footer { border-top: 1px solid var(--line); margin-top: 2.25rem; padding-top: 1.75rem }
+    footer h2 { margin: 0 }
+    address { font-style: normal; margin-top: .65rem }
+    @media (max-width: 430px) {
+      :root { font-size: 100% }
+      header { justify-content: center }
+      nav a { padding: .55rem .85rem }
+      li { padding-left: 2.25rem }
+      li::before { width: 1.65rem; line-height: 1.65rem; top: -.08rem }
+    }
+    @media print {
+      :root { font-size: 10.5pt; line-height: 1.45 }
+      body { border: 0 }
+      header, main { width: 100% }
+      nav { display: none }
+      h1 { font-size: 24pt }
+      h2, h3 { break-after: avoid }
+      article { padding: 1.25rem 0 }
+      li, .notice, footer { break-inside: avoid }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="../">
+      <svg aria-hidden="true" width="40" height="40" viewBox="0 0 128 128" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M107 81A46 46 0 1 1 99 33" stroke="#1d63f7" stroke-width="18"/>
+        <path d="M81 46 113 14 117 50Z" fill="#2171f7" stroke="#2171f7" stroke-width="6"/>
+        <path d="M70 35 43 68 62 68 56 94 85 58 65 58Z" fill="#00b878" stroke="#00b878" stroke-width="6"/>
+      </svg>
+      Recarga Fácil
+    </a>
+    <nav aria-label="Idioma / Language">
+      <a href="#es" lang="es" hreflang="es">Español</a>
+      <a href="#en" lang="en" hreflang="en">English</a>
+    </nav>
+  </header>
+  <main>
+    <article id="en" lang="en" tabindex="-1">
+      <h1>Privacy policy</h1>
+      <p class="meta">Last updated <time datetime="2026-12-17">December 17, 2026</time> · Extension version 1.1.1</p>
+      <p class="lead">Recarga Fácil works locally in Chrome. It uses the current tab’s address only when you ask it to reload a page or clear site data. The extension sends no browsing information to the publisher or third parties.</p>
+
+      <h2>What each action does</h2>
+      <p>Only the selected tab reloads. Other tabs can share data with it. Save your work before reloading.</p>
+      <ol>
+        <li>
+          <h3>Reload without cache</h3>
+          <p>Clicking the icon asks Chrome to bypass the HTTP cache for this reload. The extension does not request any data deletion.</p>
+        </li>
+        <li>
+          <h3>Clear cache and reload</h3>
+          <p>This menu option clears the HTTP cache for the current origin before reloading. An origin is the combination of protocol, host and port. Cookies and local storage are preserved.</p>
+        </li>
+        <li>
+          <h3>Clear data and reload…</h3>
+          <p>After you select <strong>Clear and reload</strong>, Chrome clears the origin’s HTTP cache and local storage (<code>localStorage</code>), plus cookies for the entire registrable domain, including its subdomains. Chrome may also clear the origin’s session storage (<code>sessionStorage</code>).</p>
+        </li>
+      </ol>
+      <p class="notice"><strong>Deletion cannot be undone.</strong> You may lose local changes. Clearing data on <code>app.example.com</code> can also sign you out of <code>admin.example.com</code>. Before confirming, choose <strong>Cancel</strong>, press Esc or close the dialog to keep your data.</p>
+
+      <h2>What the extension accesses and why</h2>
+      <p>The <code>activeTab</code> permission temporarily provides the full URL, which may include search parameters. The extension uses the URL, tab ID and navigation state to identify an HTTP or HTTPS origin and check that the same page is still active. If it detects a change during cleanup, it skips the reload. Deletion already in progress may still finish.</p>
+      <p><code>contextMenus</code> adds the two cleanup options to the icon’s menu. With <code>browsingData</code>, the extension asks Chrome to clear the selected data without reading the contents of cookies or site storage. It does not read page content or request deletion of saved passwords or browsing history.</p>
+
+      <h2>How long data is kept</h2>
+      <p>The confirmation dialog shows only the origin. The extension checks whether the tab is incognito to open the dialog in the same mode. While you decide, it keeps the URL, tab and window IDs and a single-use request ID in memory. Confirming or closing the dialog removes the pending request. If you change the address in that tab and choose <strong>Clear data and reload…</strong> again, the new confirmation replaces the old one. Restarting the extension’s background process invalidates pending requests.</p>
+      <p>The extension uses temporary data to finish the action and briefly show its status. It keeps no browsing log or permanent copy of the URL.</p>
+
+      <h2>Sharing and limited use</h2>
+      <p>Recarga Fácil has no advertising, analytics or tracking. It does not sell or share user data. Reloading a page causes Chrome to make the usual requests to the site and its content providers, under their own privacy policies.</p>
+      <p>Recarga Fácil uses information obtained through Google APIs in accordance with the Chrome Web Store User Data Policy, including its <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use" rel="noreferrer">Limited Use requirements</a>.</p>
+
+      <h2>Visiting this website</h2>
+      <p>GitHub Pages hosts the website and logs visitors’ IP addresses for security. This happens when you visit the website. The extension does not contact GitHub to reload your pages. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages" rel="noreferrer">How GitHub Pages handles visits</a>.</p>
+      <footer>
+        <h2>Control and contact</h2>
+        <p><a href="../en/">← Recarga Fácil in English</a></p>
+        <p>You can disable or remove Recarga Fácil in Chrome’s Extensions menu. If you choose to email the publisher with a privacy question, the publisher receives your email address and the information you include in your message.</p>
+        <address><strong>David Fragoso Porras</strong> · Publisher<br>
+          <a href="mailto:davidfragoso14@gmail.com">davidfragoso14@gmail.com</a>
+        </address>
+      </footer>
+    </article>
+
+    <article id="es" lang="es" tabindex="-1">
+      <h1>Política de privacidad</h1>
+      <p class="meta">Última actualización el <time datetime="2026-12-17">17 de diciembre de 2026</time> · Versión 1.1.1 de la extensión</p>
+      <p class="lead">Recarga Fácil funciona en tu navegador. Solo usa la dirección de la pestaña actual cuando le pides recargar una página o borrar datos del sitio. La extensión no envía información de navegación al editor ni a terceros.</p>
+
+      <h2>Qué hace cada opción</h2>
+      <p>Solo se recarga la pestaña elegida. Otras pestañas pueden compartir datos con ella. Guarda tu trabajo antes de recargar.</p>
+      <ol>
+        <li>
+          <h3>Recargar sin caché</h3>
+          <p>Al hacer clic en el icono, la extensión pide a Chrome que ignore la caché HTTP durante esa recarga. No solicita borrar ningún dato.</p>
+        </li>
+        <li>
+          <h3>Vaciar caché y recargar</h3>
+          <p>Esta opción del menú borra la caché HTTP del origen actual antes de recargar. El origen es la combinación de protocolo, servidor y puerto. Se conservan las cookies y el almacenamiento local.</p>
+        </li>
+        <li>
+          <h3>Borrar datos y recargar…</h3>
+          <p>Al confirmar con <strong>Borrar y recargar</strong>, Chrome elimina la caché HTTP y el almacenamiento local (<code>localStorage</code>) del origen, además de las cookies de todo el dominio registrable, incluidos sus subdominios. Chrome también puede borrar los datos de sesión (<code>sessionStorage</code>) del origen.</p>
+        </li>
+      </ol>
+      <p class="notice"><strong>El borrado es irreversible.</strong> Puedes perder cambios guardados en el navegador. Borrar datos en <code>app.ejemplo.com</code> también puede cerrar tu sesión en <code>admin.ejemplo.com</code>. Antes de confirmar, puedes elegir <strong>Cancelar</strong>, pulsar Esc o cerrar la ventana para conservar tus datos.</p>
+
+      <h2>A qué datos accede y para qué</h2>
+      <p>El permiso <code>activeTab</code> da acceso temporal a la URL completa, que puede incluir parámetros de búsqueda. La extensión usa la URL, el identificador de la pestaña y su estado de navegación para identificar el origen HTTP o HTTPS y comprobar que la misma página sigue activa. Si detecta un cambio durante la limpieza, cancela la recarga. El borrado iniciado puede terminar.</p>
+      <p>El permiso <code>contextMenus</code> añade las dos opciones de limpieza al menú del icono. Con <code>browsingData</code>, la extensión pide a Chrome que elimine los datos elegidos sin leer el contenido de las cookies ni del almacenamiento del sitio. No lee el contenido de las páginas ni solicita borrar contraseñas guardadas o el historial.</p>
+
+      <h2>Cuánto tiempo se conservan los datos</h2>
+      <p>La ventana de confirmación muestra solo el origen. La extensión comprueba si la pestaña está en modo incógnito para abrir la ventana en el mismo modo. Mientras decides, mantiene en memoria la URL, los identificadores de la pestaña y la ventana, y un identificador de un solo uso. Al confirmar o cerrar la ventana, se elimina la solicitud pendiente. Si cambias de dirección en esa pestaña y vuelves a pedir el borrado de datos, la nueva confirmación sustituye a la anterior. Si Chrome reinicia el proceso de la extensión, las solicitudes pendientes pierden su validez.</p>
+      <p>La extensión usa datos temporales para completar la acción y mostrar su estado durante unos segundos. No guarda un registro de navegación ni una copia permanente de la URL.</p>
+
+      <h2>Uso limitado y datos compartidos</h2>
+      <p>Recarga Fácil no incluye publicidad, analítica ni rastreo. No vende ni comparte datos de los usuarios. Al recargar, Chrome realiza las solicitudes habituales al sitio y a sus proveedores de contenido, sujetos a sus propias políticas de privacidad.</p>
+      <p>El uso que Recarga Fácil hace de la información obtenida mediante las API de Google cumple la política de datos de usuario de Chrome Web Store, incluidos los <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use?hl=es-419" rel="noreferrer">requisitos de uso limitado</a>.</p>
+
+      <h2>Visitas a este sitio web</h2>
+      <p>GitHub Pages aloja este sitio y registra la dirección IP de quienes lo visitan por motivos de seguridad. Esto ocurre al visitar la web. La extensión no se conecta a GitHub para recargar tus páginas. <a href="https://docs.github.com/es/pages/getting-started-with-github-pages/what-is-github-pages" rel="noreferrer">Cómo gestiona GitHub Pages las visitas</a>.</p>
+      <footer>
+        <h2>Control y contacto</h2>
+        <p>Puedes desactivar o quitar Recarga Fácil desde el menú Extensiones de Chrome. Si decides escribir al editor por una consulta de privacidad, recibirá tu dirección de correo y la información que incluyas en el mensaje.</p>
+        <address><strong>David Fragoso Porras</strong> · Editor<br>
+          <a href="mailto:davidfragoso14@gmail.com">davidfragoso14@gmail.com</a>
+        </address>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
